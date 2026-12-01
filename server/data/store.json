@@ -1,6 +1,874 @@
 {
   "projects": [
     {
+      "id": "proj-1796103807660-685",
+      "url": "www.1saras.com",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Paused",
+      "region": "Pune",
+      "imageOptimize": "Pending",
+      "reraQrStatus": "Working",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.660Z",
+      "updatedAt": "2026-12-01T05:43:27.660Z"
+    },
+    {
+      "id": "proj-1796103807649-880",
+      "url": "www.signaturee-regal.com",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Active",
+      "region": "Bangalore 1",
+      "imageOptimize": "Done",
+      "reraQrStatus": "No QR",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.649Z",
+      "updatedAt": "2026-12-01T05:43:27.649Z"
+    },
+    {
+      "id": "proj-1796103807637-79",
+      "url": "www.lit-thane.com",
+      "leadLink": "",
+      "server": "aws",
+      "campaignStatus": "Paused",
+      "region": "Thane",
+      "imageOptimize": "Pending",
+      "reraQrStatus": "Pending",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.637Z",
+      "updatedAt": "2026-12-01T05:43:27.637Z"
+    },
+    {
+      "id": "proj-1796103807622-85",
+      "url": "www.vtp-vibrance.com/",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Not Started",
+      "region": "Pune",
+      "imageOptimize": "Done",
+      "reraQrStatus": "Working",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.622Z",
+      "updatedAt": "2026-12-01T05:43:27.622Z"
+    },
+    {
+      "id": "proj-1796103807607-99",
+      "url": "www.kalaya-greens.com",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Paused",
+      "region": "Pune",
+      "imageOptimize": "Done",
+      "reraQrStatus": "Working",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.607Z",
+      "updatedAt": "2026-12-01T05:43:27.607Z"
+    },
+    {
+      "id": "proj-1796103807593-539",
+      "url": "www.camelotpune.com",
+      "leadLink": "",
+      "server": "nginx",
+      "campaignStatus": "Paused",
+      "region": "Pune",
+      "imageOptimize": "Pending",
+      "reraQrStatus": "Pending",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.593Z",
+      "updatedAt": "2026-12-01T05:43:27.593Z"
+    },
+    {
+      "id": "proj-1796103807580-342",
+      "url": "www.centralparkrunwal.com",
+      "leadLink": "",
+      "server": "nginx",
+      "campaignStatus": "Expired",
+      "region": "Pune",
+      "imageOptimize": "Pending",
+      "reraQrStatus": "Pending",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.580Z",
+      "updatedAt": "2026-12-01T05:43:27.580Z"
+    },
+    {
+      "id": "proj-1796103807566-902",
+      "url": "www.fortuna-ramky.com",
+      "leadLink": "",
+      "server": "nginx",
+      "campaignStatus": "Paused",
+      "region": "Bangalore 1",
+      "imageOptimize": "Pending",
+      "reraQrStatus": "Pending",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.566Z",
+      "updatedAt": "2026-12-01T05:43:27.566Z"
+    },
+    {
+      "id": "proj-1796103807553-75",
+      "url": "www.kohinoorvivapixel.com",
+      "leadLink": "",
+      "server": "nginx",
+      "campaignStatus": "Paused",
+      "region": "Pune",
+      "imageOptimize": "Pending",
+      "reraQrStatus": "Pending",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.553Z",
+      "updatedAt": "2026-12-01T05:43:27.553Z"
+    },
+    {
+      "id": "proj-1796103807528-518",
+      "url": "www.joyvilleskyluxe.com",
+      "leadLink": "",
+      "server": "nginx",
+      "campaignStatus": "Paused",
+      "region": "Pune",
+      "imageOptimize": "Pending",
+      "reraQrStatus": "Pending",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.527Z",
+      "updatedAt": "2026-12-01T05:43:27.527Z"
+    },
+    {
+      "id": "proj-1796103807516-688",
+      "url": "www.elarismagarpatta.com",
+      "leadLink": "",
+      "server": "nginx",
+      "campaignStatus": "Expired",
+      "region": "Pune",
+      "imageOptimize": "Pending",
+      "reraQrStatus": "Pending",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.516Z",
+      "updatedAt": "2026-12-01T05:43:27.516Z"
+    },
+    {
+      "id": "proj-1796103807501-676",
+      "url": "www.vastion-shapoorji.com",
+      "leadLink": "",
+      "server": "nginx",
+      "campaignStatus": "Paused",
+      "region": "Pune",
+      "imageOptimize": "Pending",
+      "reraQrStatus": "Pending",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.501Z",
+      "updatedAt": "2026-12-01T05:43:27.501Z"
+    },
+    {
+      "id": "proj-1796103807486-553",
+      "url": "www.hyderabad-property.com/candeur-skyline-luxury/",
+      "leadLink": "changed",
+      "server": "aws",
+      "campaignStatus": "Active",
+      "region": "Hyderabad",
+      "imageOptimize": "Done",
+      "reraQrStatus": "No QR",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.486Z",
+      "updatedAt": "2026-12-01T05:43:27.486Z"
+    },
+    {
+      "id": "proj-1796103807466-253",
+      "url": "www.hyderabad-property.com/candeur-skyline/",
+      "leadLink": "changed",
+      "server": "aws",
+      "campaignStatus": "Active",
+      "region": "Hyderabad",
+      "imageOptimize": "Done",
+      "reraQrStatus": "No QR",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.466Z",
+      "updatedAt": "2026-12-01T05:43:27.466Z"
+    },
+    {
+      "id": "proj-1796103807454-241",
+      "url": "www.avenue-eleven.com/mahalaxmi/",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Active",
+      "region": "HNI - Sobo",
+      "imageOptimize": "Done",
+      "reraQrStatus": "Working",
+      "comment": "old chatbot",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.454Z",
+      "updatedAt": "2026-12-01T05:43:27.454Z"
+    },
+    {
+      "id": "proj-1796103807441-516",
+      "url": "www.embassyworli-citadel.com/",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Paused",
+      "region": "HNI - Sobo",
+      "imageOptimize": "Done",
+      "reraQrStatus": "Working",
+      "comment": "old chatbot",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.441Z",
+      "updatedAt": "2026-12-01T05:43:27.441Z"
+    },
+    {
+      "id": "proj-1796103807427-199",
+      "url": "www.the-imperial-towers.com",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Active",
+      "region": "HNI - Sobo",
+      "imageOptimize": "Done",
+      "reraQrStatus": "Working",
+      "comment": "old chatbot",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.427Z",
+      "updatedAt": "2026-12-01T05:43:27.427Z"
+    },
+    {
+      "id": "proj-1796103807414-939",
+      "url": "www.malad-codenameopportunity.com",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Paused",
+      "region": "Western (SEO)",
+      "imageOptimize": "Done",
+      "reraQrStatus": "No RERA",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.414Z",
+      "updatedAt": "2026-12-01T05:43:27.414Z"
+    },
+    {
+      "id": "proj-1796103807401-787",
+      "url": "www.bramha-hues-sky.com",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Active",
+      "region": "Pune",
+      "imageOptimize": "Done",
+      "reraQrStatus": "Working",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.401Z",
+      "updatedAt": "2026-12-01T05:43:27.401Z"
+    },
+    {
+      "id": "proj-1796103807392-311",
+      "url": "www.tvsemerald-cascadia.com/",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Paused",
+      "region": "Bangalore 1",
+      "imageOptimize": "Done",
+      "reraQrStatus": "Working",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.392Z",
+      "updatedAt": "2026-12-01T05:43:27.392Z"
+    },
+    {
+      "id": "proj-1796103807381-580",
+      "url": "www.altamira-vtp.com",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Active",
+      "region": "Pune",
+      "imageOptimize": "Done",
+      "reraQrStatus": "No RERA",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.381Z",
+      "updatedAt": "2026-12-01T05:43:27.381Z"
+    },
+    {
+      "id": "proj-1796103807371-836",
+      "url": "www.newlaunch-mira-road.com",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Active",
+      "region": "Western",
+      "imageOptimize": "Done",
+      "reraQrStatus": "No RERA",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.371Z",
+      "updatedAt": "2026-12-01T05:43:27.371Z"
+    },
+    {
+      "id": "proj-1796103807359-110",
+      "url": "www.launch-thane.com/",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Active",
+      "region": "Thane",
+      "imageOptimize": "Done",
+      "reraQrStatus": "No RERA",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.359Z",
+      "updatedAt": "2026-12-01T05:43:27.359Z"
+    },
+    {
+      "id": "proj-1796103807347-948",
+      "url": "www.luxton-saheel.com",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Not Started",
+      "region": "Pune",
+      "imageOptimize": "Done",
+      "reraQrStatus": "Working",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.347Z",
+      "updatedAt": "2026-12-01T05:43:27.347Z"
+    },
+    {
+      "id": "proj-1796103807335-277",
+      "url": "www.taranyaairoli.com",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Not Started",
+      "region": "Navi Mumbai",
+      "imageOptimize": "Pending",
+      "reraQrStatus": "Pending",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.335Z",
+      "updatedAt": "2026-12-01T05:43:27.335Z"
+    },
+    {
+      "id": "proj-1796103807325-335",
+      "url": "www.puravankara-northernlight.com",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Active",
+      "region": "Bangalore 2",
+      "imageOptimize": "Done",
+      "reraQrStatus": "Working",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.325Z",
+      "updatedAt": "2026-12-01T05:43:27.325Z"
+    },
+    {
+      "id": "proj-1796103807314-189",
+      "url": "www.dosti-newlaunch-nerul.com",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Active",
+      "region": "Navi Mumbai",
+      "imageOptimize": "Done",
+      "reraQrStatus": "No RERA",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.314Z",
+      "updatedAt": "2026-12-01T05:43:27.314Z"
+    },
+    {
+      "id": "proj-1796103807306-690",
+      "url": "www.downtown-avenue.com",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Active",
+      "region": "Thane",
+      "imageOptimize": "Done",
+      "reraQrStatus": "Working",
+      "comment": "",
+      "ssl": {
+        "status": "untested",
+        "validTo": null,
+        "validFrom": null,
+        "daysRemaining": null,
+        "issuer": null,
+        "issuerOrg": null,
+        "subject": null,
+        "san": [],
+        "protocol": null,
+        "cipher": null,
+        "serialNumber": null,
+        "fingerprint": null,
+        "error": null,
+        "lastCheckedAt": null,
+        "responseTimeMs": null
+      },
+      "history": [],
+      "createdAt": "2026-12-01T05:43:27.306Z",
+      "updatedAt": "2026-12-01T05:43:27.306Z"
+    },
+    {
       "id": "proj-1795081651990-325",
       "url": "www.horizon-wadala.in",
       "leadLink": "changed",
@@ -42,7 +910,7 @@
         }
       ],
       "createdAt": "2026-11-19T09:47:31.990Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1795081651972-476",
@@ -87,14 +955,14 @@
         }
       ],
       "createdAt": "2026-11-19T09:47:31.972Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1795081651954-20",
       "url": "www.neoliv-grandforest-khopoli.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Not Started",
+      "campaignStatus": "Active",
       "region": "Navi Mumbai",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -132,7 +1000,7 @@
         }
       ],
       "createdAt": "2026-11-19T09:47:31.954Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1795081651937-856",
@@ -177,7 +1045,7 @@
         }
       ],
       "createdAt": "2026-11-19T09:47:31.937Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1795081651922-391",
@@ -222,14 +1090,14 @@
         }
       ],
       "createdAt": "2026-11-19T09:47:31.922Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1795081651906-168",
       "url": "www.hillretreat-panvel.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Not Started",
+      "campaignStatus": "Active",
       "region": "Navi Mumbai",
       "imageOptimize": "Done",
       "reraQrStatus": "No QR",
@@ -267,7 +1135,7 @@
         }
       ],
       "createdAt": "2026-11-19T09:47:31.906Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1795081651895-216",
@@ -312,7 +1180,7 @@
         }
       ],
       "createdAt": "2026-11-19T09:47:31.895Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1795081651881-460",
@@ -357,7 +1225,7 @@
         }
       ],
       "createdAt": "2026-11-19T09:47:31.880Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1795081651867-133",
@@ -402,7 +1270,7 @@
         }
       ],
       "createdAt": "2026-11-19T09:47:31.867Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1795081651857-746",
@@ -447,7 +1315,7 @@
         }
       ],
       "createdAt": "2026-11-19T09:47:31.857Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1795081651796-573",
@@ -492,14 +1360,14 @@
         }
       ],
       "createdAt": "2026-11-19T09:47:31.796Z",
-      "updatedAt": "2026-11-19T10:12:34.321Z"
+      "updatedAt": "2026-12-01T05:43:27.277Z"
     },
     {
       "id": "proj-1793871481298-409",
       "url": "www.monte-south.com/byculla/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Not Started",
+      "campaignStatus": "Active",
       "region": "HNI - Sobo",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -587,7 +1455,7 @@
         }
       ],
       "createdAt": "2026-11-05T09:38:01.298Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793871481280-799",
@@ -652,7 +1520,7 @@
         }
       ],
       "createdAt": "2026-11-05T09:38:01.280Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793871481266-938",
@@ -717,7 +1585,7 @@
         }
       ],
       "createdAt": "2026-11-05T09:38:01.266Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630692-179",
@@ -892,7 +1760,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.692Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630666-800",
@@ -1007,14 +1875,14 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.666Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630641-58",
       "url": "www.vtpneverbefore-kharadi.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Not Started",
+      "campaignStatus": "Active",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "No RERA",
@@ -1122,7 +1990,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.641Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630617-935",
@@ -1237,7 +2105,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.617Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630592-286",
@@ -1352,7 +2220,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.592Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630569-219",
@@ -1467,7 +2335,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.568Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630549-514",
@@ -1582,7 +2450,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.549Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630530-18",
@@ -1697,14 +2565,14 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.530Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630510-320",
       "url": "www.the-7-mahalaxmi.com/altitude/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Not Started",
+      "campaignStatus": "Active",
       "region": "HNI - Sobo",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -1812,7 +2680,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.510Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630486-474",
@@ -1933,7 +2801,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.485Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630461-297",
@@ -2048,7 +2916,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.461Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630438-547",
@@ -2163,7 +3031,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.438Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630416-44",
@@ -2278,7 +3146,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.416Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630394-527",
@@ -2393,7 +3261,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.393Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630375-233",
@@ -2508,7 +3376,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.375Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630361-725",
@@ -2519,7 +3387,7 @@
       "region": "Thane",
       "imageOptimize": "Done",
       "reraQrStatus": "No RERA",
-      "comment": "[Sync Check] Update Campaign Status to Active (per Sheet 2)",
+      "comment": "",
       "ssl": {
         "status": "valid",
         "validTo": "2027-01-22T12:25:43.000Z",
@@ -2623,7 +3491,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.361Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630344-906",
@@ -2738,7 +3606,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.344Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630340-512",
@@ -2853,7 +3721,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.340Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1793771630317-126",
@@ -2948,7 +3816,7 @@
         }
       ],
       "createdAt": "2026-11-04T05:53:50.317Z",
-      "updatedAt": "2026-11-19T10:12:34.326Z"
+      "updatedAt": "2026-12-01T05:43:27.282Z"
     },
     {
       "id": "proj-1792748025671-745",
@@ -2959,7 +3827,7 @@
       "region": "Bangalore 2",
       "imageOptimize": "Done",
       "reraQrStatus": "No QR",
-      "comment": "[Sync Check] Update Campaign Status to Paused (per Sheet 2)",
+      "comment": "",
       "ssl": {
         "status": "valid",
         "validTo": "2027-01-20T11:58:14.000Z",
@@ -3063,7 +3931,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.671Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025669-507",
@@ -3178,7 +4046,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.669Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025666-120",
@@ -3293,7 +4161,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.666Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025664-636",
@@ -3408,7 +4276,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.664Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025662-823",
@@ -3523,18 +4391,18 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.662Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025660-377",
       "url": "www.whitefield-newproperty.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Paused",
+      "campaignStatus": "Active",
       "region": "Bangalore 1",
       "imageOptimize": "Done",
       "reraQrStatus": "No RERA",
-      "comment": "[Sync Check] Update Campaign Status to Paused (per Sheet 2)",
+      "comment": "",
       "ssl": {
         "status": "valid",
         "validTo": "2027-01-19T08:09:15.000Z",
@@ -3638,7 +4506,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.660Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025659-650",
@@ -3753,7 +4621,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.659Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025657-738",
@@ -3868,7 +4736,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.657Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025655-342",
@@ -3983,7 +4851,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.655Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025654-393",
@@ -4098,7 +4966,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.654Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025652-212",
@@ -4213,7 +5081,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.652Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025650-239",
@@ -4328,7 +5196,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.650Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025649-489",
@@ -4443,7 +5311,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.649Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025647-671",
@@ -4558,7 +5426,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.647Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025645-561",
@@ -4673,7 +5541,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.645Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025644-342",
@@ -4788,7 +5656,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.644Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025642-118",
@@ -4903,7 +5771,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.642Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025640-760",
@@ -5018,7 +5886,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.640Z",
-      "updatedAt": "2026-11-19T10:12:34.344Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025639-925",
@@ -5133,7 +6001,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.638Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025637-96",
@@ -5248,7 +6116,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.637Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025635-453",
@@ -5363,7 +6231,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.635Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025634-463",
@@ -5478,7 +6346,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.634Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025632-893",
@@ -5593,7 +6461,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.632Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025630-822",
@@ -5708,7 +6576,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.630Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025629-774",
@@ -5823,7 +6691,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.629Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025627-150",
@@ -5938,7 +6806,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.627Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025626-484",
@@ -5949,7 +6817,7 @@
       "region": "Bangalore 1",
       "imageOptimize": "Done",
       "reraQrStatus": "No QR",
-      "comment": "[Sync Check] Update Campaign Status to Paused (per Sheet 2)",
+      "comment": "",
       "ssl": {
         "status": "valid",
         "validTo": "2027-01-08T05:05:52.000Z",
@@ -6053,7 +6921,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.626Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025624-847",
@@ -6168,7 +7036,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.624Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025623-611",
@@ -6283,7 +7151,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.622Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025621-271",
@@ -6398,7 +7266,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.621Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025619-661",
@@ -6513,7 +7381,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.619Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025618-989",
@@ -6628,7 +7496,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.618Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025616-385",
@@ -6743,7 +7611,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.616Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025615-833",
@@ -6858,7 +7726,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.615Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025613-786",
@@ -6973,7 +7841,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.613Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.305Z"
     },
     {
       "id": "proj-1792748025612-707",
@@ -7088,7 +7956,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.612Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025609-639",
@@ -7203,7 +8071,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.609Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025608-316",
@@ -7318,7 +8186,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.608Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025606-736",
@@ -7433,7 +8301,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.605Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025601-810",
@@ -7548,7 +8416,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.601Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025599-697",
@@ -7663,14 +8531,14 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.599Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025597-995",
       "url": "www.ekaanta-prasun.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Not Working",
@@ -7778,14 +8646,14 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.597Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025595-368",
       "url": "www.adaraprasun.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Not Working",
@@ -7893,7 +8761,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.595Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025594-180",
@@ -8008,7 +8876,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.594Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025592-915",
@@ -8123,14 +8991,14 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.592Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025590-652",
       "url": "www.monarquevtp.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Not Started",
+      "campaignStatus": "Active",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Not Working",
@@ -8238,7 +9106,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.590Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025587-433",
@@ -8353,7 +9221,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.587Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025586-187",
@@ -8468,7 +9336,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.586Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025583-342",
@@ -8583,7 +9451,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.583Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025582-528",
@@ -8698,7 +9566,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.582Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025580-818",
@@ -8813,7 +9681,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.580Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025578-840",
@@ -8928,7 +9796,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.578Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025573-404",
@@ -9043,7 +9911,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.573Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025572-288",
@@ -9158,7 +10026,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.572Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025571-64",
@@ -9273,7 +10141,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.571Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025569-215",
@@ -9365,7 +10233,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.569Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025567-526",
@@ -9480,7 +10348,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.567Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025566-35",
@@ -9575,7 +10443,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.566Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025565-581",
@@ -9708,7 +10576,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.565Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-1792748025563-969",
@@ -9823,7 +10691,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.563Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025561-2",
@@ -9938,7 +10806,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.561Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025560-577",
@@ -10075,7 +10943,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.560Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025558-347",
@@ -10190,7 +11058,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.558Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025557-538",
@@ -10305,7 +11173,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.557Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025555-303",
@@ -10420,7 +11288,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.555Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025553-344",
@@ -10535,14 +11403,14 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.553Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025549-236",
       "url": "www.rahejagalaxy-nibm.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Not Working",
@@ -10650,14 +11518,14 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.549Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025548-883",
       "url": "www.shubh-tristarresidences.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Not Working",
@@ -10765,7 +11633,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.548Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025547-528",
@@ -10880,7 +11748,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.547Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025545-227",
@@ -10995,7 +11863,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.545Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025542-618",
@@ -11110,7 +11978,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.542Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025541-964",
@@ -11225,7 +12093,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.541Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025539-64",
@@ -11340,7 +12208,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.539Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025536-708",
@@ -11455,7 +12323,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.536Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025534-20",
@@ -11570,14 +12438,14 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.534Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025531-253",
       "url": "www.mayfair-residences.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -11685,17 +12553,17 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.531Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025529-262",
       "url": "www.newtowndhanori.in/",
-      "leadLink": "",
-      "server": "aws",
-      "campaignStatus": "Paused",
+      "leadLink": "changed",
+      "server": "nginx",
+      "campaignStatus": "Active",
       "region": "Pune",
       "imageOptimize": "Pending",
-      "reraQrStatus": "Pending",
+      "reraQrStatus": "Not Working",
       "comment": "",
       "ssl": {
         "status": "expiring_soon",
@@ -11800,7 +12668,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.529Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.301Z"
     },
     {
       "id": "proj-1792748025527-479",
@@ -11915,7 +12783,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.527Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025496-872",
@@ -12030,7 +12898,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.496Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025494-84",
@@ -12122,7 +12990,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.494Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025492-570",
@@ -12237,7 +13105,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.492Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025489-723",
@@ -12352,7 +13220,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.489Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025488-185",
@@ -12467,7 +13335,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.488Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025486-952",
@@ -12582,7 +13450,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.486Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025483-974",
@@ -12697,7 +13565,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.483Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025482-525",
@@ -12811,7 +13679,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.482Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.303Z"
     },
     {
       "id": "proj-1792748025480-24",
@@ -12926,7 +13794,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.480Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-1792748025479-417",
@@ -13041,14 +13909,14 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.479Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-1792748025476-401",
       "url": "www.naiknavare-centralvista.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Not Working",
@@ -13156,7 +14024,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.476Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-1792748025475-269",
@@ -13271,7 +14139,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.475Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-1792748025473-609",
@@ -13386,7 +14254,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.473Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-1792748025472-82",
@@ -13501,7 +14369,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.472Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-1792748025470-396",
@@ -13616,14 +14484,14 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.470Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-1792748025469-860",
       "url": "www.necocentralpark.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Not Working",
@@ -13731,7 +14599,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.469Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-1792748025467-391",
@@ -13742,7 +14610,7 @@
       "region": "Western",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
-      "comment": "[Sync Check] Update Campaign Status to Active (per Sheet 2)",
+      "comment": "",
       "ssl": {
         "status": "valid",
         "validTo": "2026-12-10T11:08:12.000Z",
@@ -13846,7 +14714,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.467Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-1792748025465-25",
@@ -13961,7 +14829,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.465Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-1792748025463-708",
@@ -14076,14 +14944,14 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.463Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-1792748025461-731",
       "url": "www.birla-evamhadapsar.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -14191,7 +15059,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.461Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-1792748025458-696",
@@ -14306,7 +15174,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.458Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-1792748025456-435",
@@ -14421,14 +15289,14 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.456Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-1792748025453-759",
       "url": "www.prestige-kolshet.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Paused",
+      "campaignStatus": "Active",
       "region": "Thane",
       "imageOptimize": "Done",
       "reraQrStatus": "No RERA",
@@ -14536,7 +15404,7 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.453Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-1792748025444-960",
@@ -14651,14 +15519,14 @@
         }
       ],
       "createdAt": "2026-10-23T09:33:45.444Z",
-      "updatedAt": "2026-11-19T10:12:34.329Z"
+      "updatedAt": "2026-12-01T05:43:27.286Z"
     },
     {
       "id": "proj-1",
       "url": "www.ajmerawadala.co.in/",
       "leadLink": "changed",
       "server": "aws",
-      "campaignStatus": "Paused",
+      "campaignStatus": "Active",
       "region": "Harbar",
       "imageOptimize": "Done",
       "reraQrStatus": "Not Working",
@@ -14796,7 +15664,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.321Z"
+      "updatedAt": "2026-12-01T05:43:27.276Z"
     },
     {
       "id": "proj-2",
@@ -14953,7 +15821,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.321Z"
+      "updatedAt": "2026-12-01T05:43:27.276Z"
     },
     {
       "id": "proj-3",
@@ -15094,14 +15962,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.321Z"
+      "updatedAt": "2026-12-01T05:43:27.276Z"
     },
     {
       "id": "proj-4",
       "url": "www.divino-matunga.co.in/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Harbar",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -15251,7 +16119,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.321Z"
+      "updatedAt": "2026-12-01T05:43:27.276Z"
     },
     {
       "id": "proj-5",
@@ -15386,7 +16254,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.321Z"
+      "updatedAt": "2026-12-01T05:43:27.277Z"
     },
     {
       "id": "proj-6",
@@ -15539,7 +16407,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.321Z"
+      "updatedAt": "2026-12-01T05:43:27.277Z"
     },
     {
       "id": "proj-7",
@@ -15644,7 +16512,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.321Z"
+      "updatedAt": "2026-12-01T05:43:27.277Z"
     },
     {
       "id": "proj-8",
@@ -15769,7 +16637,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.321Z"
+      "updatedAt": "2026-12-01T05:43:27.277Z"
     },
     {
       "id": "proj-9",
@@ -15904,7 +16772,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.321Z"
+      "updatedAt": "2026-12-01T05:43:27.277Z"
     },
     {
       "id": "proj-10",
@@ -16039,14 +16907,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.321Z"
+      "updatedAt": "2026-12-01T05:43:27.277Z"
     },
     {
       "id": "proj-11",
       "url": "www.meadows-kanjur.com/",
       "leadLink": "changed",
       "server": "aws",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Central",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -16174,14 +17042,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.321Z"
+      "updatedAt": "2026-12-01T05:43:27.277Z"
     },
     {
       "id": "proj-12",
       "url": "www.vikhroli-riservo.in/",
       "leadLink": "changed",
       "server": "aws",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Central",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -16309,7 +17177,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.321Z"
+      "updatedAt": "2026-12-01T05:43:27.277Z"
     },
     {
       "id": "proj-13",
@@ -16434,7 +17302,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.322Z"
+      "updatedAt": "2026-12-01T05:43:27.277Z"
     },
     {
       "id": "proj-14",
@@ -16569,7 +17437,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.322Z"
+      "updatedAt": "2026-12-01T05:43:27.277Z"
     },
     {
       "id": "proj-15",
@@ -16704,7 +17572,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.322Z"
+      "updatedAt": "2026-12-01T05:43:27.278Z"
     },
     {
       "id": "proj-16",
@@ -16839,7 +17707,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.322Z"
+      "updatedAt": "2026-12-01T05:43:27.278Z"
     },
     {
       "id": "proj-17",
@@ -16974,7 +17842,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.322Z"
+      "updatedAt": "2026-12-01T05:43:27.278Z"
     },
     {
       "id": "proj-18",
@@ -17109,7 +17977,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.322Z"
+      "updatedAt": "2026-12-01T05:43:27.278Z"
     },
     {
       "id": "proj-19",
@@ -17266,7 +18134,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.323Z"
+      "updatedAt": "2026-12-01T05:43:27.278Z"
     },
     {
       "id": "proj-20",
@@ -17368,7 +18236,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.323Z"
+      "updatedAt": "2026-12-01T05:43:27.278Z"
     },
     {
       "id": "proj-21",
@@ -17503,14 +18371,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.323Z"
+      "updatedAt": "2026-12-01T05:43:27.278Z"
     },
     {
       "id": "proj-22",
       "url": "www.prestige-southernstarbangalore.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Bangalore 1",
       "imageOptimize": "Done",
       "reraQrStatus": "No QR",
@@ -17638,7 +18506,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.323Z"
+      "updatedAt": "2026-12-01T05:43:27.278Z"
     },
     {
       "id": "proj-23",
@@ -17791,7 +18659,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.323Z"
+      "updatedAt": "2026-12-01T05:43:27.278Z"
     },
     {
       "id": "proj-24",
@@ -17916,7 +18784,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.323Z"
+      "updatedAt": "2026-12-01T05:43:27.278Z"
     },
     {
       "id": "proj-25",
@@ -18041,7 +18909,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.323Z"
+      "updatedAt": "2026-12-01T05:43:27.279Z"
     },
     {
       "id": "proj-26",
@@ -18176,7 +19044,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.323Z"
+      "updatedAt": "2026-12-01T05:43:27.279Z"
     },
     {
       "id": "proj-27",
@@ -18301,7 +19169,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.323Z"
+      "updatedAt": "2026-12-01T05:43:27.279Z"
     },
     {
       "id": "proj-28",
@@ -18426,7 +19294,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.323Z"
+      "updatedAt": "2026-12-01T05:43:27.279Z"
     },
     {
       "id": "proj-29",
@@ -18551,7 +19419,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.323Z"
+      "updatedAt": "2026-12-01T05:43:27.279Z"
     },
     {
       "id": "proj-30",
@@ -18676,7 +19544,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.323Z"
+      "updatedAt": "2026-12-01T05:43:27.279Z"
     },
     {
       "id": "proj-31",
@@ -18811,7 +19679,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.323Z"
+      "updatedAt": "2026-12-01T05:43:27.279Z"
     },
     {
       "id": "proj-32",
@@ -18936,7 +19804,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.323Z"
+      "updatedAt": "2026-12-01T05:43:27.279Z"
     },
     {
       "id": "proj-33",
@@ -19061,14 +19929,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.323Z"
+      "updatedAt": "2026-12-01T05:43:27.279Z"
     },
     {
       "id": "proj-34",
       "url": "www.lnt-raintree.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Bangalore 2",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -19186,7 +20054,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.324Z"
+      "updatedAt": "2026-12-01T05:43:27.279Z"
     },
     {
       "id": "proj-35",
@@ -19311,7 +20179,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.324Z"
+      "updatedAt": "2026-12-01T05:43:27.280Z"
     },
     {
       "id": "proj-36",
@@ -19446,7 +20314,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.324Z"
+      "updatedAt": "2026-12-01T05:43:27.280Z"
     },
     {
       "id": "proj-37",
@@ -19571,7 +20439,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.324Z"
+      "updatedAt": "2026-12-01T05:43:27.280Z"
     },
     {
       "id": "proj-38",
@@ -19706,7 +20574,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.324Z"
+      "updatedAt": "2026-12-01T05:43:27.280Z"
     },
     {
       "id": "proj-39",
@@ -19841,7 +20709,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.324Z"
+      "updatedAt": "2026-12-01T05:43:27.280Z"
     },
     {
       "id": "proj-40",
@@ -19966,7 +20834,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.324Z"
+      "updatedAt": "2026-12-01T05:43:27.280Z"
     },
     {
       "id": "proj-41",
@@ -20107,7 +20975,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.324Z"
+      "updatedAt": "2026-12-01T05:43:27.280Z"
     },
     {
       "id": "proj-42",
@@ -20232,7 +21100,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.325Z"
+      "updatedAt": "2026-12-01T05:43:27.280Z"
     },
     {
       "id": "proj-43",
@@ -20357,14 +21225,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.325Z"
+      "updatedAt": "2026-12-01T05:43:27.280Z"
     },
     {
       "id": "proj-44",
       "url": "www.ramky-shankarpally.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Paused",
+      "campaignStatus": "Active",
       "region": "Hyderabad",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -20492,14 +21360,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.325Z"
+      "updatedAt": "2026-12-01T05:43:27.280Z"
     },
     {
       "id": "proj-45",
       "url": "www.ramky-shankarapallyvilla.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Paused",
+      "campaignStatus": "Active",
       "region": "Hyderabad",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -20627,7 +21495,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.325Z"
+      "updatedAt": "2026-12-01T05:43:27.281Z"
     },
     {
       "id": "proj-46",
@@ -20752,7 +21620,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.325Z"
+      "updatedAt": "2026-12-01T05:43:27.281Z"
     },
     {
       "id": "proj-47",
@@ -20877,7 +21745,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.325Z"
+      "updatedAt": "2026-12-01T05:43:27.281Z"
     },
     {
       "id": "proj-48",
@@ -21002,7 +21870,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.325Z"
+      "updatedAt": "2026-12-01T05:43:27.281Z"
     },
     {
       "id": "proj-49",
@@ -21141,7 +22009,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.325Z"
+      "updatedAt": "2026-12-01T05:43:27.281Z"
     },
     {
       "id": "proj-50",
@@ -21266,7 +22134,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.325Z"
+      "updatedAt": "2026-12-01T05:43:27.281Z"
     },
     {
       "id": "proj-51",
@@ -21391,7 +22259,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.325Z"
+      "updatedAt": "2026-12-01T05:43:27.281Z"
     },
     {
       "id": "proj-52",
@@ -21516,7 +22384,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.325Z"
+      "updatedAt": "2026-12-01T05:43:27.281Z"
     },
     {
       "id": "proj-53",
@@ -21651,7 +22519,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.325Z"
+      "updatedAt": "2026-12-01T05:43:27.281Z"
     },
     {
       "id": "proj-54",
@@ -21792,14 +22660,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.325Z"
+      "updatedAt": "2026-12-01T05:43:27.281Z"
     },
     {
       "id": "proj-55",
       "url": "www.aranya-byculla.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "HNI - Sobo",
       "imageOptimize": "Done",
       "reraQrStatus": "Not Working",
@@ -21933,7 +22801,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.326Z"
+      "updatedAt": "2026-12-01T05:43:27.282Z"
     },
     {
       "id": "proj-56",
@@ -21942,7 +22810,7 @@
       "server": "aws",
       "campaignStatus": "Active",
       "region": "HNI - Sobo",
-      "imageOptimize": "Pending",
+      "imageOptimize": "Done",
       "reraQrStatus": "Working",
       "comment": "old chatbot",
       "ssl": {
@@ -22068,7 +22936,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.326Z"
+      "updatedAt": "2026-12-01T05:43:27.282Z"
     },
     {
       "id": "proj-57",
@@ -22203,14 +23071,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.326Z"
+      "updatedAt": "2026-12-01T05:43:27.282Z"
     },
     {
       "id": "proj-58",
       "url": "www.trilogy-seafront.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "HNI - Sobo",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -22350,7 +23218,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.326Z"
+      "updatedAt": "2026-12-01T05:43:27.282Z"
     },
     {
       "id": "proj-59",
@@ -22465,14 +23333,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.326Z"
+      "updatedAt": "2026-12-01T05:43:27.282Z"
     },
     {
       "id": "proj-60",
       "url": "www.the-one-worli.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "HNI - Sobo",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -22600,7 +23468,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.326Z"
+      "updatedAt": "2026-12-01T05:43:27.282Z"
     },
     {
       "id": "proj-61",
@@ -22705,7 +23573,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.326Z"
+      "updatedAt": "2026-12-01T05:43:27.282Z"
     },
     {
       "id": "proj-62",
@@ -22830,7 +23698,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.326Z"
+      "updatedAt": "2026-12-01T05:43:27.282Z"
     },
     {
       "id": "proj-63",
@@ -22965,7 +23833,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.326Z"
+      "updatedAt": "2026-12-01T05:43:27.282Z"
     },
     {
       "id": "proj-64",
@@ -23100,7 +23968,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.327Z"
+      "updatedAt": "2026-12-01T05:43:27.282Z"
     },
     {
       "id": "proj-65",
@@ -23225,7 +24093,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.327Z"
+      "updatedAt": "2026-12-01T05:43:27.283Z"
     },
     {
       "id": "proj-66",
@@ -23380,7 +24248,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.327Z"
+      "updatedAt": "2026-12-01T05:43:27.283Z"
     },
     {
       "id": "proj-67",
@@ -23525,7 +24393,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.327Z"
+      "updatedAt": "2026-12-01T05:43:27.283Z"
     },
     {
       "id": "proj-68",
@@ -23630,7 +24498,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.327Z"
+      "updatedAt": "2026-12-01T05:43:27.283Z"
     },
     {
       "id": "proj-69",
@@ -23755,7 +24623,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.327Z"
+      "updatedAt": "2026-12-01T05:43:27.283Z"
     },
     {
       "id": "proj-70",
@@ -23890,7 +24758,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.327Z"
+      "updatedAt": "2026-12-01T05:43:27.283Z"
     },
     {
       "id": "proj-71",
@@ -24015,7 +24883,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.327Z"
+      "updatedAt": "2026-12-01T05:43:27.283Z"
     },
     {
       "id": "proj-72",
@@ -24140,7 +25008,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.327Z"
+      "updatedAt": "2026-12-01T05:43:27.283Z"
     },
     {
       "id": "proj-73",
@@ -24275,7 +25143,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.327Z"
+      "updatedAt": "2026-12-01T05:43:27.283Z"
     },
     {
       "id": "proj-74",
@@ -24400,7 +25268,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.327Z"
+      "updatedAt": "2026-12-01T05:43:27.284Z"
     },
     {
       "id": "proj-75",
@@ -24525,7 +25393,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.327Z"
+      "updatedAt": "2026-12-01T05:43:27.284Z"
     },
     {
       "id": "proj-76",
@@ -24650,7 +25518,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.327Z"
+      "updatedAt": "2026-12-01T05:43:27.284Z"
     },
     {
       "id": "proj-77",
@@ -24775,7 +25643,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.328Z"
+      "updatedAt": "2026-12-01T05:43:27.284Z"
     },
     {
       "id": "proj-78",
@@ -24900,7 +25768,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.328Z"
+      "updatedAt": "2026-12-01T05:43:27.284Z"
     },
     {
       "id": "proj-79",
@@ -25035,7 +25903,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.328Z"
+      "updatedAt": "2026-12-01T05:43:27.284Z"
     },
     {
       "id": "proj-80",
@@ -25160,14 +26028,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.328Z"
+      "updatedAt": "2026-12-01T05:43:27.284Z"
     },
     {
       "id": "proj-81",
       "url": "www.newlaunch-maladeast.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Paused",
+      "campaignStatus": "Active",
       "region": "Western",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -25285,7 +26153,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.328Z"
+      "updatedAt": "2026-12-01T05:43:27.284Z"
     },
     {
       "id": "proj-82",
@@ -25294,8 +26162,8 @@
       "server": "nginx",
       "campaignStatus": "Active",
       "region": "Thane",
-      "imageOptimize": "Pending",
-      "reraQrStatus": "Not Working",
+      "imageOptimize": "Done",
+      "reraQrStatus": "Working",
       "comment": "",
       "ssl": {
         "status": "valid",
@@ -25442,7 +26310,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.328Z"
+      "updatedAt": "2026-12-01T05:43:27.284Z"
     },
     {
       "id": "proj-83",
@@ -25567,7 +26435,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.328Z"
+      "updatedAt": "2026-12-01T05:43:27.284Z"
     },
     {
       "id": "proj-84",
@@ -25702,7 +26570,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.328Z"
+      "updatedAt": "2026-12-01T05:43:27.285Z"
     },
     {
       "id": "proj-85",
@@ -25837,7 +26705,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.328Z"
+      "updatedAt": "2026-12-01T05:43:27.285Z"
     },
     {
       "id": "proj-86",
@@ -25972,7 +26840,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.328Z"
+      "updatedAt": "2026-12-01T05:43:27.285Z"
     },
     {
       "id": "proj-87",
@@ -26107,7 +26975,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.328Z"
+      "updatedAt": "2026-12-01T05:43:27.285Z"
     },
     {
       "id": "proj-88",
@@ -26264,7 +27132,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.328Z"
+      "updatedAt": "2026-12-01T05:43:27.285Z"
     },
     {
       "id": "proj-89",
@@ -26421,7 +27289,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.328Z"
+      "updatedAt": "2026-12-01T05:43:27.285Z"
     },
     {
       "id": "proj-90",
@@ -26566,7 +27434,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.328Z"
+      "updatedAt": "2026-12-01T05:43:27.285Z"
     },
     {
       "id": "proj-91",
@@ -26707,7 +27575,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.329Z"
+      "updatedAt": "2026-12-01T05:43:27.285Z"
     },
     {
       "id": "proj-92",
@@ -26832,7 +27700,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.329Z"
+      "updatedAt": "2026-12-01T05:43:27.285Z"
     },
     {
       "id": "proj-93",
@@ -26967,14 +27835,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.329Z"
+      "updatedAt": "2026-12-01T05:43:27.286Z"
     },
     {
       "id": "proj-94",
       "url": "www.parkcitykolshet.in/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Thane",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -27102,7 +27970,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.329Z"
+      "updatedAt": "2026-12-01T05:43:27.286Z"
     },
     {
       "id": "proj-95",
@@ -27227,16 +28095,16 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.329Z"
+      "updatedAt": "2026-12-01T05:43:27.286Z"
     },
     {
       "id": "proj-96",
       "url": "www.westgate-newlaunch.com/",
-      "leadLink": "",
+      "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Paused",
+      "campaignStatus": "Active",
       "region": "Thane",
-      "imageOptimize": "Pending",
+      "imageOptimize": "Done",
       "reraQrStatus": "Not Working",
       "comment": "",
       "ssl": {
@@ -27352,7 +28220,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.329Z"
+      "updatedAt": "2026-12-01T05:43:27.286Z"
     },
     {
       "id": "proj-97",
@@ -27487,7 +28355,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.329Z"
+      "updatedAt": "2026-12-01T05:43:27.286Z"
     },
     {
       "id": "proj-98",
@@ -27612,7 +28480,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.329Z"
+      "updatedAt": "2026-12-01T05:43:27.286Z"
     },
     {
       "id": "proj-99",
@@ -27737,18 +28605,18 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.329Z"
+      "updatedAt": "2026-12-01T05:43:27.286Z"
     },
     {
       "id": "proj-100",
       "url": "www.ascendthane.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Paused",
+      "campaignStatus": "Active",
       "region": "Thane",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
-      "comment": "add banner disclaimer",
+      "comment": "",
       "ssl": {
         "status": "expired",
         "validTo": "2026-10-23T09:49:47.000Z",
@@ -27872,7 +28740,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.329Z"
+      "updatedAt": "2026-12-01T05:43:27.286Z"
     },
     {
       "id": "proj-101",
@@ -27997,7 +28865,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.329Z"
+      "updatedAt": "2026-12-01T05:43:27.286Z"
     },
     {
       "id": "proj-102",
@@ -28122,7 +28990,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.329Z"
+      "updatedAt": "2026-12-01T05:43:27.287Z"
     },
     {
       "id": "proj-103",
@@ -28247,7 +29115,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.329Z"
+      "updatedAt": "2026-12-01T05:43:27.287Z"
     },
     {
       "id": "proj-104",
@@ -28372,7 +29240,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.330Z"
+      "updatedAt": "2026-12-01T05:43:27.287Z"
     },
     {
       "id": "proj-105",
@@ -28497,7 +29365,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.330Z"
+      "updatedAt": "2026-12-01T05:43:27.287Z"
     },
     {
       "id": "proj-106",
@@ -28622,7 +29490,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.330Z"
+      "updatedAt": "2026-12-01T05:43:27.287Z"
     },
     {
       "id": "proj-107",
@@ -28747,7 +29615,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.330Z"
+      "updatedAt": "2026-12-01T05:43:27.287Z"
     },
     {
       "id": "proj-108",
@@ -28882,7 +29750,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.330Z"
+      "updatedAt": "2026-12-01T05:43:27.287Z"
     },
     {
       "id": "proj-109",
@@ -29017,7 +29885,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.330Z"
+      "updatedAt": "2026-12-01T05:43:27.287Z"
     },
     {
       "id": "proj-110",
@@ -29142,7 +30010,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.330Z"
+      "updatedAt": "2026-12-01T05:43:27.288Z"
     },
     {
       "id": "proj-111",
@@ -29267,7 +30135,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.330Z"
+      "updatedAt": "2026-12-01T05:43:27.288Z"
     },
     {
       "id": "proj-112",
@@ -29424,7 +30292,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.330Z"
+      "updatedAt": "2026-12-01T05:43:27.288Z"
     },
     {
       "id": "proj-113",
@@ -29559,7 +30427,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.330Z"
+      "updatedAt": "2026-12-01T05:43:27.288Z"
     },
     {
       "id": "proj-114",
@@ -29694,16 +30562,16 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.331Z"
+      "updatedAt": "2026-12-01T05:43:27.288Z"
     },
     {
       "id": "proj-115",
       "url": "www.everrahadapsar.com",
-      "leadLink": "",
+      "leadLink": "changed",
       "server": "aws",
-      "campaignStatus": "Paused",
+      "campaignStatus": "Active",
       "region": "Pune",
-      "imageOptimize": "Pending",
+      "imageOptimize": "Done",
       "reraQrStatus": "Working",
       "comment": "",
       "ssl": {
@@ -29819,7 +30687,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.331Z"
+      "updatedAt": "2026-12-01T05:43:27.288Z"
     },
     {
       "id": "proj-116",
@@ -29954,7 +30822,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.331Z"
+      "updatedAt": "2026-12-01T05:43:27.288Z"
     },
     {
       "id": "proj-117",
@@ -30111,7 +30979,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.331Z"
+      "updatedAt": "2026-12-01T05:43:27.288Z"
     },
     {
       "id": "proj-118",
@@ -30246,14 +31114,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.331Z"
+      "updatedAt": "2026-12-01T05:43:27.288Z"
     },
     {
       "id": "proj-119",
       "url": "www.theastriakamdhenu.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -30381,14 +31249,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.331Z"
+      "updatedAt": "2026-12-01T05:43:27.289Z"
     },
     {
       "id": "proj-120",
       "url": "www.1sarasbaug.com/",
       "leadLink": "changed",
       "server": "aws",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Pending",
       "reraQrStatus": "Working",
@@ -30516,14 +31384,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.331Z"
+      "updatedAt": "2026-12-01T05:43:27.289Z"
     },
     {
       "id": "proj-121",
       "url": "www.kamdhenu-goldenselect.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -30673,7 +31541,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.331Z"
+      "updatedAt": "2026-12-01T05:43:27.289Z"
     },
     {
       "id": "proj-122",
@@ -30826,17 +31694,17 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.332Z"
+      "updatedAt": "2026-12-01T05:43:27.289Z"
     },
     {
       "id": "proj-123",
       "url": "www.burgundymagarpatta.com/",
-      "leadLink": "",
+      "leadLink": "changed",
       "server": "aws",
-      "campaignStatus": "Paused",
+      "campaignStatus": "Active",
       "region": "Pune",
-      "imageOptimize": "Pending",
-      "reraQrStatus": "Not Working",
+      "imageOptimize": "Done",
+      "reraQrStatus": "Working",
       "comment": "",
       "ssl": {
         "status": "valid",
@@ -30951,17 +31819,17 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.332Z"
+      "updatedAt": "2026-12-01T05:43:27.289Z"
     },
     {
       "id": "proj-124",
       "url": "www.5racecourse.co/",
       "leadLink": "changed",
       "server": "aws",
-      "campaignStatus": "Paused",
+      "campaignStatus": "Active",
       "region": "Pune",
-      "imageOptimize": "Pending",
-      "reraQrStatus": "Not Working",
+      "imageOptimize": "Done",
+      "reraQrStatus": "Working",
       "comment": "",
       "ssl": {
         "status": "valid",
@@ -31086,7 +31954,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.332Z"
+      "updatedAt": "2026-12-01T05:43:27.289Z"
     },
     {
       "id": "proj-125",
@@ -31243,7 +32111,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.332Z"
+      "updatedAt": "2026-12-01T05:43:27.289Z"
     },
     {
       "id": "proj-126",
@@ -31378,7 +32246,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.332Z"
+      "updatedAt": "2026-12-01T05:43:27.289Z"
     },
     {
       "id": "proj-127",
@@ -31513,7 +32381,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.332Z"
+      "updatedAt": "2026-12-01T05:43:27.290Z"
     },
     {
       "id": "proj-128",
@@ -31522,7 +32390,7 @@
       "server": "nginx",
       "campaignStatus": "Active",
       "region": "Pune",
-      "imageOptimize": "Pending",
+      "imageOptimize": "Done",
       "reraQrStatus": "Working",
       "comment": "",
       "ssl": {
@@ -31648,7 +32516,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.332Z"
+      "updatedAt": "2026-12-01T05:43:27.290Z"
     },
     {
       "id": "proj-129",
@@ -31783,7 +32651,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.332Z"
+      "updatedAt": "2026-12-01T05:43:27.290Z"
     },
     {
       "id": "proj-130",
@@ -31936,14 +32804,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.332Z"
+      "updatedAt": "2026-12-01T05:43:27.290Z"
     },
     {
       "id": "proj-131",
       "url": "www.raviadara-kondhwa.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Pending",
       "reraQrStatus": "Not Working",
@@ -32093,7 +32961,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.332Z"
+      "updatedAt": "2026-12-01T05:43:27.290Z"
     },
     {
       "id": "proj-132",
@@ -32218,7 +33086,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.332Z"
+      "updatedAt": "2026-12-01T05:43:27.290Z"
     },
     {
       "id": "proj-133",
@@ -32353,7 +33221,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.332Z"
+      "updatedAt": "2026-12-01T05:43:27.290Z"
     },
     {
       "id": "proj-134",
@@ -32488,7 +33356,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.333Z"
+      "updatedAt": "2026-12-01T05:43:27.291Z"
     },
     {
       "id": "proj-135",
@@ -32623,7 +33491,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.333Z"
+      "updatedAt": "2026-12-01T05:43:27.291Z"
     },
     {
       "id": "proj-136",
@@ -32757,7 +33625,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.333Z"
+      "updatedAt": "2026-12-01T05:43:27.291Z"
     },
     {
       "id": "proj-137",
@@ -32910,14 +33778,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.333Z"
+      "updatedAt": "2026-12-01T05:43:27.291Z"
     },
     {
       "id": "proj-138",
       "url": "www.osianalmanova-rad.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Pending",
       "reraQrStatus": "Not Working",
@@ -33067,7 +33935,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.333Z"
+      "updatedAt": "2026-12-01T05:43:27.291Z"
     },
     {
       "id": "proj-139",
@@ -33224,7 +34092,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.333Z"
+      "updatedAt": "2026-12-01T05:43:27.291Z"
     },
     {
       "id": "proj-140",
@@ -33349,7 +34217,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.333Z"
+      "updatedAt": "2026-12-01T05:43:27.291Z"
     },
     {
       "id": "proj-141",
@@ -33506,14 +34374,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.333Z"
+      "updatedAt": "2026-12-01T05:43:27.292Z"
     },
     {
       "id": "proj-142",
       "url": "www.vardhaman-sky.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Pending",
       "reraQrStatus": "Working",
@@ -33641,7 +34509,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.333Z"
+      "updatedAt": "2026-12-01T05:43:27.292Z"
     },
     {
       "id": "proj-143",
@@ -33776,7 +34644,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.333Z"
+      "updatedAt": "2026-12-01T05:43:27.292Z"
     },
     {
       "id": "proj-144",
@@ -33911,7 +34779,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.333Z"
+      "updatedAt": "2026-12-01T05:43:27.292Z"
     },
     {
       "id": "proj-145",
@@ -34036,7 +34904,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.334Z"
+      "updatedAt": "2026-12-01T05:43:27.292Z"
     },
     {
       "id": "proj-146",
@@ -34161,7 +35029,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.334Z"
+      "updatedAt": "2026-12-01T05:43:27.292Z"
     },
     {
       "id": "proj-147",
@@ -34286,7 +35154,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.334Z"
+      "updatedAt": "2026-12-01T05:43:27.292Z"
     },
     {
       "id": "proj-148",
@@ -34421,7 +35289,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.334Z"
+      "updatedAt": "2026-12-01T05:43:27.292Z"
     },
     {
       "id": "proj-149",
@@ -34556,7 +35424,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.334Z"
+      "updatedAt": "2026-12-01T05:43:27.292Z"
     },
     {
       "id": "proj-150",
@@ -34681,7 +35549,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.334Z"
+      "updatedAt": "2026-12-01T05:43:27.293Z"
     },
     {
       "id": "proj-151",
@@ -34838,7 +35706,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.334Z"
+      "updatedAt": "2026-12-01T05:43:27.293Z"
     },
     {
       "id": "proj-152",
@@ -34995,7 +35863,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.334Z"
+      "updatedAt": "2026-12-01T05:43:27.293Z"
     },
     {
       "id": "proj-153",
@@ -35130,7 +35998,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.334Z"
+      "updatedAt": "2026-12-01T05:43:27.293Z"
     },
     {
       "id": "proj-154",
@@ -35265,14 +36133,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.334Z"
+      "updatedAt": "2026-12-01T05:43:27.293Z"
     },
     {
       "id": "proj-155",
       "url": "www.greenfront.in",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Pending",
       "reraQrStatus": "Not Working",
@@ -35400,7 +36268,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.334Z"
+      "updatedAt": "2026-12-01T05:43:27.293Z"
     },
     {
       "id": "proj-156",
@@ -35553,7 +36421,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.334Z"
+      "updatedAt": "2026-12-01T05:43:27.293Z"
     },
     {
       "id": "proj-157",
@@ -35688,7 +36556,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.335Z"
+      "updatedAt": "2026-12-01T05:43:27.293Z"
     },
     {
       "id": "proj-158",
@@ -35841,7 +36709,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.335Z"
+      "updatedAt": "2026-12-01T05:43:27.294Z"
     },
     {
       "id": "proj-159",
@@ -35976,7 +36844,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.335Z"
+      "updatedAt": "2026-12-01T05:43:27.294Z"
     },
     {
       "id": "proj-160",
@@ -35985,7 +36853,7 @@
       "server": "nginx",
       "campaignStatus": "Active",
       "region": "Pune",
-      "imageOptimize": "Pending",
+      "imageOptimize": "Done",
       "reraQrStatus": "Working",
       "comment": "",
       "ssl": {
@@ -36111,7 +36979,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.335Z"
+      "updatedAt": "2026-12-01T05:43:27.294Z"
     },
     {
       "id": "proj-161",
@@ -36216,7 +37084,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.335Z"
+      "updatedAt": "2026-12-01T05:43:27.294Z"
     },
     {
       "id": "proj-162",
@@ -36351,7 +37219,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.335Z"
+      "updatedAt": "2026-12-01T05:43:27.294Z"
     },
     {
       "id": "proj-163",
@@ -36504,14 +37372,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.335Z"
+      "updatedAt": "2026-12-01T05:43:27.294Z"
     },
     {
       "id": "proj-164",
       "url": "www.goyal-myhomesanctuary.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -36629,14 +37497,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.335Z"
+      "updatedAt": "2026-12-01T05:43:27.294Z"
     },
     {
       "id": "proj-165",
       "url": "www.kumar-parc.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Not Working",
@@ -36784,7 +37652,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.335Z"
+      "updatedAt": "2026-12-01T05:43:27.294Z"
     },
     {
       "id": "proj-166",
@@ -36909,7 +37777,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.335Z"
+      "updatedAt": "2026-12-01T05:43:27.295Z"
     },
     {
       "id": "proj-167",
@@ -37034,14 +37902,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.335Z"
+      "updatedAt": "2026-12-01T05:43:27.295Z"
     },
     {
       "id": "proj-168",
       "url": "www.aceayodhya-wakad.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -37189,7 +38057,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.335Z"
+      "updatedAt": "2026-12-01T05:43:27.295Z"
     },
     {
       "id": "proj-169",
@@ -37324,7 +38192,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.336Z"
+      "updatedAt": "2026-12-01T05:43:27.295Z"
     },
     {
       "id": "proj-170",
@@ -37449,14 +38317,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.336Z"
+      "updatedAt": "2026-12-01T05:43:27.295Z"
     },
     {
       "id": "proj-171",
       "url": "www.supremetowers-koregaonpark.com/",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -37594,7 +38462,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.336Z"
+      "updatedAt": "2026-12-01T05:43:27.295Z"
     },
     {
       "id": "proj-172",
@@ -37729,7 +38597,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.336Z"
+      "updatedAt": "2026-12-01T05:43:27.295Z"
     },
     {
       "id": "proj-173",
@@ -37834,7 +38702,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.336Z"
+      "updatedAt": "2026-12-01T05:43:27.295Z"
     },
     {
       "id": "proj-174",
@@ -37979,7 +38847,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.336Z"
+      "updatedAt": "2026-12-01T05:43:27.296Z"
     },
     {
       "id": "proj-175",
@@ -38132,7 +39000,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.336Z"
+      "updatedAt": "2026-12-01T05:43:27.296Z"
     },
     {
       "id": "proj-176",
@@ -38257,7 +39125,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.336Z"
+      "updatedAt": "2026-12-01T05:43:27.296Z"
     },
     {
       "id": "proj-177",
@@ -38392,7 +39260,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.336Z"
+      "updatedAt": "2026-12-01T05:43:27.296Z"
     },
     {
       "id": "proj-178",
@@ -38517,7 +39385,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.336Z"
+      "updatedAt": "2026-12-01T05:43:27.296Z"
     },
     {
       "id": "proj-179",
@@ -38652,18 +39520,18 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.336Z"
+      "updatedAt": "2026-12-01T05:43:27.296Z"
     },
     {
       "id": "proj-180",
       "url": "www.greenterraces-panvel.in/",
       "leadLink": "changed",
       "server": "aws",
-      "campaignStatus": "Paused",
+      "campaignStatus": "Active",
       "region": "Navi Mumbai",
       "imageOptimize": "Pending",
       "reraQrStatus": "Not Working",
-      "comment": "need to add more rera qr",
+      "comment": "",
       "ssl": {
         "status": "valid",
         "validTo": "2027-01-22T01:06:30.000Z",
@@ -38777,7 +39645,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.337Z"
+      "updatedAt": "2026-12-01T05:43:27.296Z"
     },
     {
       "id": "proj-181",
@@ -38912,7 +39780,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.337Z"
+      "updatedAt": "2026-12-01T05:43:27.296Z"
     },
     {
       "id": "proj-182",
@@ -39069,7 +39937,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.337Z"
+      "updatedAt": "2026-12-01T05:43:27.297Z"
     },
     {
       "id": "proj-183",
@@ -39226,7 +40094,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.337Z"
+      "updatedAt": "2026-12-01T05:43:27.297Z"
     },
     {
       "id": "proj-184",
@@ -39371,14 +40239,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.337Z"
+      "updatedAt": "2026-12-01T05:43:27.297Z"
     },
     {
       "id": "proj-185",
       "url": "www.thearena-fortunecity-panvel.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Navi Mumbai",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -39506,7 +40374,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.337Z"
+      "updatedAt": "2026-12-01T05:43:27.297Z"
     },
     {
       "id": "proj-186",
@@ -39631,7 +40499,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.337Z"
+      "updatedAt": "2026-12-01T05:43:27.297Z"
     },
     {
       "id": "proj-187",
@@ -39766,7 +40634,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.337Z"
+      "updatedAt": "2026-12-01T05:43:27.297Z"
     },
     {
       "id": "proj-188",
@@ -39901,7 +40769,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.337Z"
+      "updatedAt": "2026-12-01T05:43:27.297Z"
     },
     {
       "id": "proj-189",
@@ -40058,7 +40926,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.337Z"
+      "updatedAt": "2026-12-01T05:43:27.297Z"
     },
     {
       "id": "proj-190",
@@ -40215,7 +41083,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.337Z"
+      "updatedAt": "2026-12-01T05:43:27.298Z"
     },
     {
       "id": "proj-191",
@@ -40350,7 +41218,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.337Z"
+      "updatedAt": "2026-12-01T05:43:27.298Z"
     },
     {
       "id": "proj-192",
@@ -40475,7 +41343,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.338Z"
+      "updatedAt": "2026-12-01T05:43:27.298Z"
     },
     {
       "id": "proj-193",
@@ -40600,7 +41468,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.338Z"
+      "updatedAt": "2026-12-01T05:43:27.298Z"
     },
     {
       "id": "proj-194",
@@ -40725,7 +41593,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.338Z"
+      "updatedAt": "2026-12-01T05:43:27.298Z"
     },
     {
       "id": "proj-195",
@@ -40850,7 +41718,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.338Z"
+      "updatedAt": "2026-12-01T05:43:27.298Z"
     },
     {
       "id": "proj-196",
@@ -40975,7 +41843,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.338Z"
+      "updatedAt": "2026-12-01T05:43:27.298Z"
     },
     {
       "id": "proj-197",
@@ -41100,7 +41968,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.338Z"
+      "updatedAt": "2026-12-01T05:43:27.298Z"
     },
     {
       "id": "proj-198",
@@ -41235,7 +42103,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.338Z"
+      "updatedAt": "2026-12-01T05:43:27.298Z"
     },
     {
       "id": "proj-199",
@@ -41360,14 +42228,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.338Z"
+      "updatedAt": "2026-12-01T05:43:27.299Z"
     },
     {
       "id": "proj-200",
       "url": "www.prideworldcity-township.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Not Working",
@@ -41517,7 +42385,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.338Z"
+      "updatedAt": "2026-12-01T05:43:27.299Z"
     },
     {
       "id": "proj-201",
@@ -41642,7 +42510,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.338Z"
+      "updatedAt": "2026-12-01T05:43:27.299Z"
     },
     {
       "id": "proj-202",
@@ -41777,14 +42645,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.338Z"
+      "updatedAt": "2026-12-01T05:43:27.299Z"
     },
     {
       "id": "proj-203",
       "url": "www.57-avenue.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Pune",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -41912,7 +42780,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.339Z"
+      "updatedAt": "2026-12-01T05:43:27.299Z"
     },
     {
       "id": "proj-204",
@@ -42037,7 +42905,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.339Z"
+      "updatedAt": "2026-12-01T05:43:27.299Z"
     },
     {
       "id": "proj-205",
@@ -42162,7 +43030,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.339Z"
+      "updatedAt": "2026-12-01T05:43:27.299Z"
     },
     {
       "id": "proj-206",
@@ -42287,7 +43155,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.339Z"
+      "updatedAt": "2026-12-01T05:43:27.299Z"
     },
     {
       "id": "proj-207",
@@ -42412,7 +43280,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.339Z"
+      "updatedAt": "2026-12-01T05:43:27.300Z"
     },
     {
       "id": "proj-208",
@@ -42537,7 +43405,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.339Z"
+      "updatedAt": "2026-12-01T05:43:27.300Z"
     },
     {
       "id": "proj-209",
@@ -42672,7 +43540,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.339Z"
+      "updatedAt": "2026-12-01T05:43:27.300Z"
     },
     {
       "id": "proj-210",
@@ -42807,7 +43675,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.339Z"
+      "updatedAt": "2026-12-01T05:43:27.300Z"
     },
     {
       "id": "proj-211",
@@ -42942,7 +43810,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.339Z"
+      "updatedAt": "2026-12-01T05:43:27.300Z"
     },
     {
       "id": "proj-212",
@@ -43077,7 +43945,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.339Z"
+      "updatedAt": "2026-12-01T05:43:27.300Z"
     },
     {
       "id": "proj-213",
@@ -43212,7 +44080,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.340Z"
+      "updatedAt": "2026-12-01T05:43:27.300Z"
     },
     {
       "id": "proj-214",
@@ -43347,7 +44215,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.340Z"
+      "updatedAt": "2026-12-01T05:43:27.300Z"
     },
     {
       "id": "proj-215",
@@ -43482,7 +44350,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.340Z"
+      "updatedAt": "2026-12-01T05:43:27.301Z"
     },
     {
       "id": "proj-216",
@@ -43617,7 +44485,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.340Z"
+      "updatedAt": "2026-12-01T05:43:27.301Z"
     },
     {
       "id": "proj-217",
@@ -43628,7 +44496,7 @@
       "region": "Bangalore 1",
       "imageOptimize": "Done",
       "reraQrStatus": "No QR",
-      "comment": "[Sync Check] Update Campaign Status to Paused (per Sheet 2)",
+      "comment": "",
       "ssl": {
         "status": "expiring_soon",
         "validTo": "2026-12-01T08:33:29.000Z",
@@ -43752,7 +44620,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.340Z"
+      "updatedAt": "2026-12-01T05:43:27.301Z"
     },
     {
       "id": "proj-218",
@@ -43887,14 +44755,14 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.340Z"
+      "updatedAt": "2026-12-01T05:43:27.301Z"
     },
     {
       "id": "proj-219",
       "url": "www.invictus-bandra.com",
       "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Active",
+      "campaignStatus": "Paused",
       "region": "Harbar",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
@@ -44022,7 +44890,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.340Z"
+      "updatedAt": "2026-12-01T05:43:27.301Z"
     },
     {
       "id": "proj-220",
@@ -44033,7 +44901,7 @@
       "region": "Bangalore 1",
       "imageOptimize": "Done",
       "reraQrStatus": "Working",
-      "comment": "[Sync Check] Update Campaign Status to Paused (per Sheet 2)",
+      "comment": "",
       "ssl": {
         "status": "expiring_soon",
         "validTo": "2026-12-03T08:16:07.000Z",
@@ -44157,7 +45025,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.340Z"
+      "updatedAt": "2026-12-01T05:43:27.301Z"
     },
     {
       "id": "proj-221",
@@ -44282,7 +45150,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.340Z"
+      "updatedAt": "2026-12-01T05:43:27.301Z"
     },
     {
       "id": "proj-222",
@@ -44407,7 +45275,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.340Z"
+      "updatedAt": "2026-12-01T05:43:27.301Z"
     },
     {
       "id": "proj-223",
@@ -44657,7 +45525,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-225",
@@ -44782,7 +45650,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-226",
@@ -44917,18 +45785,18 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-227",
       "url": "www.shapoorji-treeclouds.com",
-      "leadLink": "pending",
+      "leadLink": "changed",
       "server": "nginx",
-      "campaignStatus": "Paused",
+      "campaignStatus": "Active",
       "region": "Pune",
-      "imageOptimize": "Pending",
-      "reraQrStatus": "Pending",
-      "comment": "rera number mismatch",
+      "imageOptimize": "Done",
+      "reraQrStatus": "Working",
+      "comment": "",
       "ssl": {
         "status": "expired",
         "validTo": "2026-09-18T10:54:45.000Z",
@@ -45042,7 +45910,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.341Z"
+      "updatedAt": "2026-12-01T05:43:27.302Z"
     },
     {
       "id": "proj-228",
@@ -45181,7 +46049,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-229",
@@ -45316,7 +46184,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.342Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-230",
@@ -45455,7 +46323,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     },
     {
       "id": "proj-231",
@@ -45590,7 +46458,7 @@
         }
       ],
       "createdAt": "2026-08-24T12:20:20.332Z",
-      "updatedAt": "2026-11-19T10:12:34.343Z"
+      "updatedAt": "2026-12-01T05:43:27.304Z"
     }
   ],
   "scheduledLogs": [
@@ -45669,10 +46537,10 @@
     "sheetUrl": "https://docs.google.com/spreadsheets/d/19zPX2r44uHXVd06JxYf1A3suXgMhBYvME99gVmRnC9g/edit?gid=442182826#gid=442182826",
     "sheetId": "19zPX2r44uHXVd06JxYf1A3suXgMhBYvME99gVmRnC9g",
     "webhookUrl": "",
-    "lastSyncedAt": "2026-11-19T10:12:34.427Z",
+    "lastSyncedAt": "2026-12-01T05:43:27.820Z",
     "syncStatus": "synced",
     "syncError": null,
-    "totalSyncedRows": 366
+    "totalSyncedRows": 394
   },
-  "lastUpdated": "2026-11-19T10:12:34.427Z"
+  "lastUpdated": "2026-12-01T05:43:27.820Z"
 }
